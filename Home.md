@@ -4,7 +4,7 @@
 ##### Felix Pountney - 46986700
 ##### Daniel Cottrell - 46991656
 
-Need to include two paragraphs on roles and team photo.
+Need to include two paragraphs on roles.
 
 ![rsz_662ef76c3a0af](https://github.com/daniel-cottrell/Thor-white/assets/140556705/bce7f6cb-8bc0-4c9f-bf8f-848730341b95)
 
