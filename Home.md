@@ -122,6 +122,11 @@ The IoT Protocol used will be MQTT with JSON encoding for both of the MQTT topic
 #### Data Rate
 The MQTT JSON packet includes between 20-62 Characters or between 20-62 bytes of information when using both ASCII and UTF-8 encodings. This results in a data transfer rate ranging between 40-124 bytes per second, as two packets per second are sent during peak communication.
 
+#### Message Protocal Diagram
+![MQTT Time Synchonisation](https://github.com/daniel-cottrell/Thor-white/assets/63140345/34b4809b-defd-46a9-98cc-e43cecad90dc)
+
+
+![MQTT Shake Ackowledge](https://github.com/daniel-cottrell/Thor-white/assets/63140345/dde17e22-e3d1-4110-9009-ab5845844918)
 
 
 ### Algorithm Schemes
