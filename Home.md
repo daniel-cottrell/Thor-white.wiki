@@ -47,3 +47,4 @@ An example scenario that the system can operate in is a billboard display or adv
 ![DIKW_pyramid_abstraction](https://github.com/daniel-cottrell/Thor-white/assets/140556705/400043a9-025b-42cf-b61b-6dff8641e7b9)
 
 ### Equipment
+The equipment used in this project are the 9 M5Core2s, and a PC to display a GUI of real-time information received.
