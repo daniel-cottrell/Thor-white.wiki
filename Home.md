@@ -20,11 +20,6 @@ For further details, refer to the Key Performance Indicator section below.
 The KPIs for this project are:
 1. Time synchronisation of M5 Core2
 This is measured through a combination of the data displayed on the GUI and the visual synchronisation of the animations between different M5 Core2’s. This shows the success of using MQTT to transfer information, JSON to package data, and the time synchronisation algorithm. The following performance threshold would be used,
-| Time delay  | Condition |
-| -------- | ------- |
-| <150ms  | Good |
-| <800ms | Satisfactory |
-| >150ms | Imporvement Needed |
 
 | Time delay  | Condition | 
 | :---        |    :----:   |
@@ -32,7 +27,23 @@ This is measured through a combination of the data displayed on the GUI and the 
 | <800ms   | Satisfactory        |
 | >800ms | Imporvement Needed        |
 
-2. The gyroscope synchronization should enable the M5Core2 displays to turn simultaneously and automatically adjust their orientation based on user input, to the nearest 90 degrees.
+2. Gyroscope rotation reaction
+This would be measured through visual changes of flipping on an animation on a display as the device is rotated 180 degrees. This index would show the ability to read the gyro sensor and convert this into information about the orientation. The following performance threshold would be used,
+
+| Time delay  | Condition | 
+| :---        |    :----:   |
+| <500ms      | Good       |
+| >500ms   | Imporvement Needed        |
+
+
+| Rotation Angle Detection Error  | Condition | 
+| :---        |    :----:   |
+| <10°     | Good       |
+| <40°  | Satisfactory        |
+| >40°   | Imporvement Needed       |
+
+
+
 3. The PC GUI should successfully receive real-time sensor data from the M5Core2 displays, which is the gyroscope and accelerometer readings, and display it in a user-friendly format within 1 second of transmission.
 4. The PC should be able to send commands or instructions to the M5Core2 displays with a success rate of at least 95% over a continuous 5-minute period, with an average latency of less than 50 milliseconds.
 5. The system should maintain a library of 10 different animations that cycle continuously, with each animation transitioning smoothly to the next at intervals of 10 seconds.
