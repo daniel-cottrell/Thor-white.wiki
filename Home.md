@@ -97,7 +97,7 @@ The sensors used are in the M5Core2s, which are the gyroscope and accelerometer 
 
 
 ### Algorithm Schemes
-
+No AI or machine learning algorithms are used for this project, since the displays don't need to be able to learn anything, and instead only rely on the gyroscope and accelerometer data. However, MQTT and IoT will be used in this project to transfer information back and forth.
 
 ### DIKW Pyramid Abstraction
 An example scenario that the system can operate in is a billboard display or advertisements, which use multiple displays to get people's attention but also need to be synchronised to look good.
