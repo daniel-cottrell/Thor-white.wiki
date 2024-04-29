@@ -42,6 +42,8 @@ The sensors used are in the M5Core2s, which are the gyroscope and accelerometer 
 
 
 ### DIKW Pyramid Abstraction
+An example scenario that the system can operate in is a billboard display or advertisements, which use multiple displays to get people's attention but also need to be synchronised to look good.
 
+![DIKW_pyramid_abstraction](https://github.com/daniel-cottrell/Thor-white/assets/140556705/400043a9-025b-42cf-b61b-6dff8641e7b9)
 
 ### Equipment
