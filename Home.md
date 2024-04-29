@@ -28,7 +28,7 @@ This is measured through a combination of the data displayed on the GUI and the 
 | :---        |    :----:   |
 | <150ms      | Good       |
 | <800ms   | Satisfactory        |
-| >800ms | Imporvement Needed        |
+| >800ms | Improvement Needed        |
 
 2. Gyroscope rotation reaction
 This would be measured through visual changes of flipping on an animation on a display as the device is rotated 180 degrees. This index would show the ability to read the gyro sensor and convert this into information about the orientation. The following performance threshold would be used,
@@ -36,14 +36,14 @@ This would be measured through visual changes of flipping on an animation on a d
 | Time delay  | Condition | 
 | :---        |    :----:   |
 | <500ms      | Good       |
-| >500ms   | Imporvement Needed        |
+| >500ms   | Improvement Needed        |
 
 
 | Rotation Angle Detection Error  | Condition | 
 | :---        |    :----:   |
 | <10°     | Good       |
 | <40°  | Satisfactory        |
-| >40°   | Imporvement Needed       |
+| >40°   | Improvement Needed       |
 
 
 3. PC GUI visualisation of the state of 9x M5 core2 display
@@ -65,14 +65,14 @@ Measured through a pause or playing of animation when a shake is registered. It 
 | Time delay  | Condition | 
 | :---        |    :----:   |
 | <500ms      | Good       |
-| >500ms   | Imporvement Needed        |
+| >500ms   | Improvement Needed        |
 
 
 | Accuracy of shake detection  | Condition | 
 | :---        |    :----:   |
 | >85%    | Good       |
 | >65%  | Satisfactory        |
-| <65%   | Imporvement Needed       |
+| <65%   | Improvement Needed       |
 
 
 6.  Animation consistency
@@ -83,7 +83,7 @@ Measured through the consistency of the time between changes in animation frames
 | :---        |    :----:   |
 | <50ms    | Good       |
 | <200ms  | Satisfactory        |
-| >200ms   | Imporvement Needed       |
+| >200ms   | Improvement Needed       |
 
 
 ### System Overview
