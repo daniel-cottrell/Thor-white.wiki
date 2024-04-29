@@ -99,7 +99,7 @@ PC Implementation:
 
 M5Core2 Implementation:
 
-
+![M5Core2](https://github.com/daniel-cottrell/Thor-white/assets/140556705/1c4be16e-1130-4e38-894b-4f5d0a2c417a)
 
 ### Sensor Integration
 The sensors used are in the M5Core2s, which are the gyroscope and accelerometer sensor. They are used to determine the orientation of the M5Core2, as well as the acceleration. They are integrate by sending information to the PC, which processes it and sends back an updated display for the M5Core2s. This is outlined in the diagram underneath.
