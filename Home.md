@@ -14,7 +14,7 @@ Need to include two paragraphs on roles.
 The project we have decided to do is the Synchronised Mult-display. This involves:
 - Using the M5Core2s to create a synchronised display that can show a graphics animation, using 9 M5Core2 displays
 - The array of M5Core2s will be synchronised, in such a way that it appears as a single display
-- Use zephyr on the M5Core2
+- Use Zephyr on the M5Core2
 - Use the wifi protocol
 
 For further details, refer to the Key Performance Indicator section below.
@@ -22,6 +22,7 @@ For further details, refer to the Key Performance Indicator section below.
 ### Key Performance Indicators
 The KPIs for this project are:
 1. Time synchronisation of M5 Core2
+
 This is measured through a combination of the data displayed on the GUI and the visual synchronisation of the animations between different M5 Core2’s. This shows the success of using MQTT to transfer information, JSON to package data, and the time synchronisation algorithm. The following performance threshold would be used,
 
 | Time delay  | Condition | 
@@ -31,6 +32,7 @@ This is measured through a combination of the data displayed on the GUI and the 
 | >800ms | Improvement Needed        |
 
 2. Gyroscope rotation reaction
+
 This would be measured through visual changes of flipping on an animation on a display as the device is rotated 180 degrees. This index would show the ability to read the gyro sensor and convert this into information about the orientation. The following performance threshold would be used,
 
 | Time delay  | Condition | 
@@ -47,19 +49,22 @@ This would be measured through visual changes of flipping on an animation on a d
 
 
 3. PC GUI visualisation of the state of 9x M5 core2 display
-Measured through reaction of the GUI showing current time synchronisation, orientation and animation being displayed. This shows the implementation of MQQT and JSON on the computer program. The following performance threshold would be used,
+
+Measured through reaction of the GUI showing current time synchronisation, orientation and animation being displayed. This shows the implementation of MQTT and JSON on the computer program. The following performance threshold would be used,
 * Able to display M5 core 2 orientation
 * Able to display current animation used
 * Able to show shake registered on accelerometer and which M5 core 2 registered
 * Able to show time synchronisation statistics 
 
 4. PC GUI interaction/control of animation and display order
+
 Measured through the ability to change animation and display order through the GUI. This shows the ability to publish to MQTT, as well as for the M5 Core2 to adjust display order in real-time. The following performance metrics will be used,
 * Able to change animation shown on the display grid
 * Able to adjust M5 core2 order in display grid
 * Able to manually adjust time-synchronisation statistics
 
 5. Accelerometer shake registration and reaction
+
 Measured through a pause or playing of animation when a shake is registered. It shows the ability to read the accelerometer sensor as well as synthesise this data into registering the action of a shake. The performance would be measured by the reliability of registering a shake and the time to pause the animation using the following performance metrics,
 
 | Time delay  | Condition | 
@@ -77,7 +82,7 @@ Measured through a pause or playing of animation when a shake is registered. It 
 
 6.  Animation consistency
 
-Measured through the consistency of the time between changes in animation frames and will show the use of FreeRTOS, in particular, the use of a multi-threaded design so that the animation doesn’t get held up on MQTT read, writes or external interrupts such as gyro reading. The following performance threshold would be used,
+Measured through the consistency of the time between changes in animation frames and will show the use of Zephyr, in particular, the use of a multi-threaded design so that the animation doesn’t get held up on MQTT read, writes or external interrupts such as gyro reading. The following performance threshold would be used,
 
 | Time Between Animation Change  | Condition | 
 | :---        |    :----:   |
