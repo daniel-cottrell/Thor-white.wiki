@@ -5,7 +5,7 @@
 In this project, I will be responsible for synchronizing the M5 core2's internal clocks, ensuring all components operate on a unified timeframe. Once complete, I will tackle the custom animation displayed across the 9 nodes. Integration of the accelerometer to capture user movement, in particular, a shake that will pause the animation, allowing for interactive control. Additionally, there is two-way communication with the MQTT server, enabling the project to send and receive messages as needed.
 
 ##### Daniel Cottrell - 46991656
-
+In this project, I will focus on getting the gyroscope sensor readings, to determine the orientation of the M5Core2. Then, I will also implement the capability to adjust the display in that M5Core2 to make sure that it is aligned and continuous with the rest of the displays. I will help out with the GUI side of things too, and show information about the orientation of the M5Core2s.
 
 ![rsz_662ef76c3a0af](https://github.com/daniel-cottrell/Thor-white/assets/140556705/bce7f6cb-8bc0-4c9f-bf8f-848730341b95)
 
