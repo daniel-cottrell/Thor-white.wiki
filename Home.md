@@ -98,6 +98,16 @@ The sensors used are in the M5Core2s, which are the gyroscope and accelerometer 
 
 ### Wireless Network Communication
 
+#### Network Topology
+The network topology will consist of Wi-Fi communication via two separate MQTT topics. The first is for time synchronisation, which will be used by the nine m5Core2, and the second is for commands and status updates, which will be used by the computer and the nine m5Core2s.
+
+#### IoT Protocol
+The IoT Protocol used will be MQTT with JSON encoding for both of the MQTT topics.
+
+#### Data Rate
+The MQTT JSON packet includes between 20-62 Characters or between 20-62 bytes of information when using both ASCII and UTF-8 encodings. This results in a data transfer rate ranging between 40-124 bytes per second, as two packets per second are sent during peak communication.
+
+
 
 ### Algorithm Schemes
 No AI or machine learning algorithms are used for this project, since the displays don't need to be able to learn anything, and instead only rely on the gyroscope and accelerometer data. However, MQTT and IoT will be used in this project to transfer information back and forth.
