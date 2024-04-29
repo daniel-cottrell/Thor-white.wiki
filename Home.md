@@ -89,7 +89,17 @@ Measured through the consistency of the time between changes in animation frames
 ### System Overview
 The system overview involves showing how the hardware components interact with each other, and a top-level flowchart of the software implementation of them. This is in the diagrams below.
 
+System Hardware Interactions:
+
 ![hardware_architecture](https://github.com/daniel-cottrell/Thor-white/assets/140556705/b7abc6ef-5994-494c-a040-d25c3dad7405)
+
+PC Implementation:
+
+![PC](https://github.com/daniel-cottrell/Thor-white/assets/140556705/04280461-693e-4696-a375-f37d75d87990)
+
+M5Core2 Implementation:
+
+
 
 ### Sensor Integration
 The sensors used are in the M5Core2s, which are the gyroscope and accelerometer sensor. They are used to determine the orientation of the M5Core2, as well as the acceleration. They are integrate by sending information to the PC, which processes it and sends back an updated display for the M5Core2s. This is outlined in the diagram underneath.
