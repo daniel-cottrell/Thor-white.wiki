@@ -14,6 +14,7 @@ The project we have decided to do is the Synchronised Mult-display. This involve
 - The array of M5Core2s will be synchronised, in such a way that it appears as a single display
 - Use zephyr on the M5Core2
 - Use the wifi protocol
+
 For further details, refer to the Key Performance Indicator section below.
 
 ### Key Performance Indicators
