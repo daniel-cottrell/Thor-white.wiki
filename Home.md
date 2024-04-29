@@ -26,10 +26,11 @@ This is measured through a combination of the data displayed on the GUI and the 
 | <800ms | Satisfactory |
 | >150ms | Imporvement Needed |
 
-| Syntax      | Description | Test Text     |
-| :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
-| Paragraph   | Text        | And more      |
+| Time delay  | Condition | 
+| :---        |    :----:   |
+| <150ms      | Good       |
+| <800ms   | Satisfactory        |
+| >800ms | Imporvement Needed        |
 
 2. The gyroscope synchronization should enable the M5Core2 displays to turn simultaneously and automatically adjust their orientation based on user input, to the nearest 90 degrees.
 3. The PC GUI should successfully receive real-time sensor data from the M5Core2 displays, which is the gyroscope and accelerometer readings, and display it in a user-friendly format within 1 second of transmission.
