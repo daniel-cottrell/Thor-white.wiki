@@ -26,10 +26,14 @@ The KPIs for this project are:
 6. The M5Core2 displays should accurately detect and respond to shakes, which will trigger the next animation to appear within 100 milliseconds of detecting a shake.
 
 ### System Overview
+The system overview involves showing how the hardware components interact with each other, and a top-level flowchart of the software implementation of them. This is in the diagrams below.
 
+![hardware_architecture](https://github.com/daniel-cottrell/Thor-white/assets/140556705/b7abc6ef-5994-494c-a040-d25c3dad7405)
 
 ### Sensor Integration
+The sensors used are in the M5Core2s, which are the gyroscope and accelerometer sensor. They are used to determine the orientation of the M5Core2, as well as the acceleration. They are integrate by sending information to the PC, which processes it and sends back an updated display for the M5Core2s. This is outlined in the diagram underneath.
 
+![system_integration](https://github.com/daniel-cottrell/Thor-white/assets/140556705/77277e33-5ba6-43da-8fdb-cc6eead97401)
 
 ### Wireless Network Communication
 
