@@ -43,11 +43,45 @@ This would be measured through visual changes of flipping on an animation on a d
 | >40°   | Imporvement Needed       |
 
 
+3. PC GUI visualisation of the state of 9x M5 core2 display
+Measured through reaction of the GUI showing current time synchronisation, orientation and animation being displayed. This shows the implementation of MQQT and JSON on the computer program. The following performance threshold would be used,
+* Able to display M5 core 2 orientation
+* Able to display current animation used
+* Able to show shake registered on accelerometer and which M5 core 2 registered
+* Able to show time synchronisation statistics 
 
-3. The PC GUI should successfully receive real-time sensor data from the M5Core2 displays, which is the gyroscope and accelerometer readings, and display it in a user-friendly format within 1 second of transmission.
-4. The PC should be able to send commands or instructions to the M5Core2 displays with a success rate of at least 95% over a continuous 5-minute period, with an average latency of less than 50 milliseconds.
-5. The system should maintain a library of 10 different animations that cycle continuously, with each animation transitioning smoothly to the next at intervals of 10 seconds.
-6. The M5Core2 displays should accurately detect and respond to shakes, which will trigger the next animation to appear within 100 milliseconds of detecting a shake.
+4. PC GUI interaction/control of animation and display order
+Measured through the ability to change animation and display order through the GUI. This shows the ability to publish to MQTT, as well as for the M5 Core2 to adjust display order in real-time. The following performance metrics will be used,
+* Able to change animation shown on the display grid
+* Able to adjust M5 core2 order in display grid
+* Able to manually adjust time-synchronisation statistics
+
+5. Accelerometer shake registration and reaction
+Measured through a pause or playing of animation when a shake is registered. It shows the ability to read the accelerometer sensor as well as synthesise this data into registering the action of a shake. The performance would be measured by the reliability of registering a shake and the time to pause the animation using the following performance metrics,
+
+| Time delay  | Condition | 
+| :---        |    :----:   |
+| <500ms      | Good       |
+| >500ms   | Imporvement Needed        |
+
+
+| Accuracy of shake detection  | Condition | 
+| :---        |    :----:   |
+| >85%    | Good       |
+| >65%  | Satisfactory        |
+| <65%   | Imporvement Needed       |
+
+
+6.  Animation consistency
+
+Measured through the consistency of the time between changes in animation frames and will show the use of FreeRTOS, in particular, the use of a multi-threaded design so that the animation doesn’t get held up on MQTT read, writes or external interrupts such as gyro reading. The following performance threshold would be used,
+
+| Time Between Animation Change  | Condition | 
+| :---        |    :----:   |
+| <50ms    | Good       |
+| <200ms  | Satisfactory        |
+| >200ms   | Imporvement Needed       |
+
 
 ### System Overview
 The system overview involves showing how the hardware components interact with each other, and a top-level flowchart of the software implementation of them. This is in the diagrams below.
