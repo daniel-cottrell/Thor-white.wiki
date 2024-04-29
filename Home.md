@@ -2,9 +2,10 @@
 
 ## Group Members
 ##### Felix Pountney - 46986700
+In this project, I will be responsible for synchronizing the M5 core2's internal clocks, ensuring all components operate on a unified timeframe. Once complete, I will tackle the custom animation displayed across the 9 nodes. Integration of the accelerometer to capture user movement, in particular, a shake that will pause the animation, allowing for interactive control. Additionally, there is two-way communication with the MQTT server, enabling the project to send and receive messages as needed.
+
 ##### Daniel Cottrell - 46991656
 
-Need to include two paragraphs on roles.
 
 ![rsz_662ef76c3a0af](https://github.com/daniel-cottrell/Thor-white/assets/140556705/bce7f6cb-8bc0-4c9f-bf8f-848730341b95)
 
