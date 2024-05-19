@@ -146,3 +146,6 @@ This week, we worked on getting the sensor values from the M5Core2s, and printin
 
 ## Week 12
 This week, we set up the GUI that will display the information, and worked out a JSON protocol for sending messages that the GUI could pick up via MQTT and display. We also fine-tuned the system, adding the capabilities that were outlined in the KPIs.
+
+## Project configurability and Field Deploying Plan
+
