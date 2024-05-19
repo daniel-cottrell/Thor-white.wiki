@@ -140,3 +140,9 @@ An example scenario that the system can operate in is a billboard display or adv
 
 ### Equipment
 The equipment used in this project are the 9 M5Core2s, and a PC to display a GUI of real-time information received.
+
+## Week 11
+This week, we worked on getting the sensor values from the M5Core2s, and printing out the gyroscope and accelerometer data. We also set up the basis for the MQTT communication of all the M5Core2s, and looked at how to synchronise the animation through time control.
+
+## Week 12
+This week, we set up the GUI that will display the information, and worked out a JSON protocol for sending messages that the GUI could pick up via MQTT and display. We also fine-tuned the system, adding the capabilities that were outlined in the KPIs.
