@@ -149,3 +149,13 @@ This week, we set up the GUI that will display the information, and worked out a
 
 ## Project configurability and Field Deploying Plan
 
+Outline	of steps taken to ensure that the project firmware and hardware can be (re) configured for additional features:
+
+- The firmware is modularised into distinct sections for sensor reading, displaying the GUI, network communication, and time synchronisation
+- USB interfaces can be used for initial setup and configuration, which can load settings onto the M5Core2s and troubleshoot hardware issues
+
+Outline	of steps taken to ensure that the project can be deployed in the field by non-project members:
+
+- Pre-configure the units based on its specific position in the display array
+- Ensure that a reliable Wifi access point is available, and test the network coverage and signal strength
+- Power on the M5Core2 units, using the PC GUI to check synchronisation and sensor readings
